@@ -297,24 +297,61 @@ html{scroll-padding-top:90px}.sub{min-width:290px}
 @media(max-width:899px){.pt i[data-ill]{height:140px}.pt h3{min-height:64px;font-size:16px}.sk{grid-template-columns:1fr}.skic{max-width:260px}.ibig{float:none;width:70%;margin:0 auto 16px}}
 .p1 h3,.p3 h3,.p4 h3{color:var(--spruce)}.p2 h3{color:#fff}
 .emb:not(.av){padding:3.5%}.emb.sm:not(.av){padding:4%}
-/* v9 mobile hero fix */
-@media(max-width:899px){
-.hh{min-height:auto;display:block;padding:104px 0 64px}
-.hh>.w{grid-template-columns:minmax(0,1fr);gap:48px;text-align:center}
-.hh .ht{min-width:0}
-.hh h1{font-size:clamp(28px,8.4vw,44px);line-height:1.18;overflow-wrap:break-word}
-.hh .sub{font-size:16px;max-width:none}
-.hh .btn{margin:0 4px 10px}
+/* Unified mobile hero layout */
+@media (max-width: 899px) {
+  .hh {
+    min-height: auto;
+    display: block;
+    padding: 104px 0 64px;
+    overflow: hidden;
+  }
+  .hh > .w {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 32px;
+    width: 100%;
+    max-width: 100%;
+    padding-inline: 20px;
+    text-align: center;
+    overflow: visible;
+    box-sizing: border-box;
+  }
+  .hh .ht {
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+  }
+  .hh h1 {
+    font-size: clamp(28px, 8vw, 44px);
+    line-height: 1.18;
+    margin-bottom: 16px;
+    overflow-wrap: break-word;
+  }
+  .hh .lead {
+    display: block;
+    font-size: 16px;
+    max-width: 100%;
+    margin: 0 auto 24px;
+  }
+  .avw {
+    width: min(230px, 58vw);
+    margin: 6px auto 0;
+  }
+  .hh .btn {
+    margin: 0 4px 10px;
+  }
 }
 
-/* v9 mobile hero (hero subtitle class renamed .sub -> .lead; .sub is the nav drop-down) */
-@media(max-width:899px){
- .hh{min-height:auto;display:block;padding:104px 0 64px}
- .hh>.w{grid-template-columns:1fr;gap:48px;text-align:center;overflow:visible}
- .hh .ht{min-width:0}
- .hh h1{font-size:clamp(30px,8.4vw,46px);line-height:1.18;margin-bottom:16px;overflow-wrap:break-word}
- .hh .lead{display:block;font-size:16px;max-width:100%;margin:0 auto 24px}
- .avw{width:min(230px,58vw);margin:6px auto 0}
- .hh .btn{margin:0 4px 10px}
+@media (max-width: 480px) {
+  .hh {
+    padding-top: 96px;
+  }
+  .hh h1 {
+    font-size: clamp(26px, 8.2vw, 36px);
+  }
+  .hh .btn {
+    padding: 11px 18px;
+    font-size: 13.5px;
+  }
 }
-@media(max-width:480px){.hh{padding-top:96px}.hh h1{font-size:clamp(28px,8.6vw,36px)}.hh .btn{padding:11px 18px;font-size:13.5px}}
