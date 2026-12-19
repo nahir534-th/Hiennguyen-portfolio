@@ -192,18 +192,18 @@ html{scroll-padding-top:90px}.sub{min-width:290px}
 .orb.o2{inset:-58px;border:1px solid rgba(255,255,255,.28)}.orb.o2:after{width:9px;height:9px;background:#fff;top:auto;bottom:-4px;box-shadow:0 0 14px 4px rgba(255,255,255,.5)}
 .hh h1{font-size:clamp(38px,5.4vw,74px);line-height:1.12;margin:0 0 22px}.ln{display:block}
 .hl{color:#D9F23A;background:linear-gradient(100deg,#D9F23A 35%,#fff 50%,#D9F23A 65%) 0 0/220% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.sub{max-width:600px;font-size:19px;line-height:1.7;color:#fff!important;margin:0 0 30px}
+.lead{max-width:600px;font-size:19px;line-height:1.7;color:#fff!important;margin:0 0 30px}
 .scue{position:absolute;left:50%;bottom:28px;margin-left:-13px;z-index:2;width:26px;height:42px;border:2px solid rgba(255,255,255,.7);border-radius:14px}.scue i{position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#D9F23A}
 @media(prefers-reduced-motion:no-preference){
 .ph:before{animation:kb 26s ease-in-out infinite alternate}@keyframes kb{to{scale:1.1}}
 .avw{animation:avf 7s ease-in-out infinite}@keyframes avf{50%{translate:0 -12px}}.avw:before{animation:gl 4s ease-in-out infinite}@keyframes gl{50%{opacity:.4;transform:scale(1.08)}}
 .orb{animation:rot 38s linear infinite}.orb.o2{animation-duration:64s;animation-direction:reverse}@keyframes rot{to{transform:rotate(360deg)}}
 .hl{animation:shm 5s linear infinite}@keyframes shm{to{background-position:-220% 0}}
-.ln,.sub,.hh .btn,.ban .eyebrow,.ban h1,.ban p{animation:up .95s cubic-bezier(.2,.8,.2,1) both}
-.ln:nth-child(2){animation-delay:.25s}.sub{animation-delay:.5s}.hh .b1{animation-delay:.7s}.hh .b2{animation-delay:.8s}.ban h1{animation-delay:.12s}.ban p{animation-delay:.28s}
+.ln,.lead,.hh .btn,.ban .eyebrow,.ban h1,.ban p{animation:up .95s cubic-bezier(.2,.8,.2,1) both}
+.ln:nth-child(2){animation-delay:.25s}.lead{animation-delay:.5s}.hh .b1{animation-delay:.7s}.hh .b2{animation-delay:.8s}.ban h1{animation-delay:.12s}.ban p{animation-delay:.28s}
 @keyframes up{from{opacity:0;transform:translateY(28px)}}
 .scue i{animation:wh 1.9s ease-in-out infinite}@keyframes wh{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(15px)}}}
-@media(max-width:899px){.hh>.w{gap:56px;text-align:center}.avw{width:min(240px,62vw);margin:10px auto 0}.orb{inset:-18px}.orb.o2{inset:-36px}.sub{margin-inline:auto;font-size:16px}.scue{display:none}}
+@media(max-width:899px){.hh>.w{gap:56px;text-align:center}.avw{width:min(240px,62vw);margin:10px auto 0}.orb{inset:-18px}.orb.o2{inset:-36px}.lead{margin-inline:auto;font-size:16px}.scue{display:none}}
 /* v6 light theme + detail pages */
 .dark{background:#EDF5EF;color:var(--ink)}.dark h2,.dark h3{color:var(--spruce)}.dark .eyebrow{color:var(--court)}.dark .card{background:#fff;border-color:var(--line)}.dark .card p,.dark .card li{color:var(--mute)}
 .pat:before{opacity:1;background:repeating-linear-gradient(115deg,rgba(23,64,47,.045) 0 2px,transparent 2px 14px)}
@@ -297,3 +297,24 @@ html{scroll-padding-top:90px}.sub{min-width:290px}
 @media(max-width:899px){.pt i[data-ill]{height:140px}.pt h3{min-height:64px;font-size:16px}.sk{grid-template-columns:1fr}.skic{max-width:260px}.ibig{float:none;width:70%;margin:0 auto 16px}}
 .p1 h3,.p3 h3,.p4 h3{color:var(--spruce)}.p2 h3{color:#fff}
 .emb:not(.av){padding:3.5%}.emb.sm:not(.av){padding:4%}
+/* v9 mobile hero fix */
+@media(max-width:899px){
+.hh{min-height:auto;display:block;padding:104px 0 64px}
+.hh>.w{grid-template-columns:minmax(0,1fr);gap:48px;text-align:center}
+.hh .ht{min-width:0}
+.hh h1{font-size:clamp(28px,8.4vw,44px);line-height:1.18;overflow-wrap:break-word}
+.hh .sub{font-size:16px;max-width:none}
+.hh .btn{margin:0 4px 10px}
+}
+
+/* v9 mobile hero (hero subtitle class renamed .sub -> .lead; .sub is the nav drop-down) */
+@media(max-width:899px){
+ .hh{min-height:auto;display:block;padding:104px 0 64px}
+ .hh>.w{grid-template-columns:1fr;gap:48px;text-align:center;overflow:visible}
+ .hh .ht{min-width:0}
+ .hh h1{font-size:clamp(30px,8.4vw,46px);line-height:1.18;margin-bottom:16px;overflow-wrap:break-word}
+ .hh .lead{display:block;font-size:16px;max-width:100%;margin:0 auto 24px}
+ .avw{width:min(230px,58vw);margin:6px auto 0}
+ .hh .btn{margin:0 4px 10px}
+}
+@media(max-width:480px){.hh{padding-top:96px}.hh h1{font-size:clamp(28px,8.6vw,36px)}.hh .btn{padding:11px 18px;font-size:13.5px}}
